@@ -8,7 +8,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    niri.url = "github:niri-wm/niri";
+    # niri.url = "github:niri-wm/niri";
     nvf.url = "github:BenjaminCB/nvf";
     stylix = {
       url = "github:nix-community/stylix";
@@ -18,10 +18,10 @@
       url = "github:negrel/wooz";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    zen-browser = {
-      url = "github:0xc000022070/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # zen-browser = {
+    #   url = "github:0xc000022070/zen-browser-flake";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
   };
 
   outputs = {

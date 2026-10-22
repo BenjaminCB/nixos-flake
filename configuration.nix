@@ -53,7 +53,7 @@
 
   # wayland
   programs.niri.enable = true;
-  programs.niri.package = inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  # programs.niri.package = inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.default;
   programs.xwayland.enable = true;
   services.displayManager.sddm = {
     enable = false;
@@ -167,7 +167,7 @@
     ++ [
       inputs.nvf.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.wooz.packages.${pkgs.stdenv.hostPlatform.system}.default
-      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+      # inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
 
   environment.sessionVariables = {
