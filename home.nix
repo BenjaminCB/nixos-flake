@@ -40,9 +40,7 @@
     devenv
     libreoffice
     typst
-    (obsidian.override {
-      electron = electron_42;
-    })
+    obsidian
     nautilus
     libreoffice
     brightnessctl
@@ -56,9 +54,7 @@
     texlivePackages.firamath
     texlivePackages.firamath-otf
     texpresso
-    aider-chat-full
     claude-code
-    codex
     en-croissant
     stockfish
 
