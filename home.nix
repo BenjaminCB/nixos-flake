@@ -96,6 +96,7 @@
   programs.tofi = import ./programs/tofi.nix {inherit lib;};
   programs.waybar = import ./programs/waybar/waybar.nix {inherit lib;};
   programs.rofi = import ./programs/rofi/rofi.nix {inherit lib;};
+  programs.fish.enable = true;
 
   home.file.justfile = {
     enable = true;
