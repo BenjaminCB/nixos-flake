@@ -209,6 +209,27 @@
         "type": "github"
       }
     },
+    "niri": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797796226,
+        "narHash": "sha256-n91VZV4hL5KfCAM+tE6uygBjuV0+P1NGL/Yd9lCpT0g=",
+        "owner": "BenjaminCB",
+        "repo": "niri",
+        "rev": "2af338b447e43791b035146e5c78bd9c1a9a409f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "BenjaminCB",
+        "ref": "zoom",
+        "repo": "niri",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1794386569,
@@ -321,6 +342,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "niri": "niri",
         "nixpkgs": "nixpkgs",
         "nvf": "nvf",
         "stylix": "stylix",

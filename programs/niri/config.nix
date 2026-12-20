@@ -378,7 +378,16 @@ in ''
       Mod+R hotkey-overlay-title="Run an Application: rofi" { spawn "rofi" "-show" "run"; }
       Mod+B hotkey-overlay-title="Open a Browser: firefox" { spawn "firefox"; }
       Mod+G hotkey-overlay-title="Screenshot" { spawn "sh" "-c" "grim -g \"$(slurp)\" - | swappy -f -"; }
-      Mod+Z hotkey-overlay-title="wooz (zoom)" { spawn "wooz"; }
+      // Built-in desktop zoom (magnifier) for the monitor under the cursor.
+      // The view follows the cursor when it pushes against the screen edges.
+      Mod+Alt+WheelScrollUp   hotkey-overlay-title="Zoom In" { zoom-in; }
+      Mod+Alt+WheelScrollDown hotkey-overlay-title="Zoom Out" { zoom-out; }
+      Mod+Alt+0 hotkey-overlay-title="Reset Zoom" { zoom-reset; }
+      // Hold Mod+Z and move the mouse to pan the zoomed view.
+      Mod+Z hotkey-overlay-title="Pan Zoomed View (hold)" {
+          press { zoom-pan-start; }
+          release { zoom-pan-stop; }
+      }
       Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
       // You can also use a shell. Do this if you need pipes, multiple commands, etc.

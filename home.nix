@@ -92,6 +92,7 @@
   programs.delta.enableGitIntegration = true;
   programs.kitty = import ./programs/kitty.nix;
   programs.zathura = import ./programs/zathura.nix;
+  programs.fish.enable = true;
   programs.direnv = import ./programs/direnv.nix;
   programs.tofi = import ./programs/tofi.nix {inherit lib;};
   programs.waybar = import ./programs/waybar/waybar.nix {inherit lib;};

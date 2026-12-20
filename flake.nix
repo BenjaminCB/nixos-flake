@@ -8,7 +8,11 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # niri.url = "github:niri-wm/niri";
+    # niri fork with the built-in zoom feature.
+    niri = {
+      url = "github:BenjaminCB/niri/zoom";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nvf.url = "github:BenjaminCB/nvf";
     stylix = {
       url = "github:nix-community/stylix";
