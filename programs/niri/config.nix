@@ -382,6 +382,9 @@ in ''
       // The view follows the cursor when it pushes against the screen edges.
       Mod+Alt+WheelScrollUp   hotkey-overlay-title="Zoom In" { zoom-in; }
       Mod+Alt+WheelScrollDown hotkey-overlay-title="Zoom Out" { zoom-out; }
+      // Two-finger scroll on the touchpad (pinching while holding Mod also zooms).
+      Mod+Alt+TouchpadScrollUp   hotkey-overlay-title=null { zoom-in; }
+      Mod+Alt+TouchpadScrollDown hotkey-overlay-title=null { zoom-out; }
       Mod+Alt+0 hotkey-overlay-title="Reset Zoom" { zoom-reset; }
       // Hold Mod+Z and move the mouse to pan the zoomed view.
       Mod+Z hotkey-overlay-title="Pan Zoomed View (hold)" {
