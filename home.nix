@@ -110,6 +110,12 @@
     target = ".XCompose";
   };
 
+  home.file.claude-md = {
+    enable = true;
+    source = ./programs/claude/CLAUDE.md;
+    target = ".claude/CLAUDE.md";
+  };
+
   xdg.mimeApps = {
     enable = true;
     defaultApplications = {
