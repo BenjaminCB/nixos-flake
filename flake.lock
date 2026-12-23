@@ -306,11 +306,11 @@
         "nvf": "nvf_2"
       },
       "locked": {
-        "lastModified": 1788941862,
-        "narHash": "sha256-VNxYMITDG+icKEGewxv1hQGKLLoofyT2ta9CvkArUjs=",
+        "lastModified": 1798025146,
+        "narHash": "sha256-d6UJ29HM1syRfd+5h4H8uXxw5FtaQTEZPXGdtAbmnRk=",
         "owner": "BenjaminCB",
         "repo": "nvf",
-        "rev": "77e7d9c413fc8ef92655155972bb4351d762277e",
+        "rev": "ccd7f9bbe8bdfff25db52253d8bd12398b9a85e5",
         "type": "github"
       },
       "original": {
